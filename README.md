@@ -14,14 +14,8 @@
 </h1>
 
 <div align="center">
-  <a href="https://t.me/artifico_ru">
-    <img src="https://img.shields.io/badge/Primary%20Contact-Telegram-3A6FDB?style=for-the-badge&logo=telegram&logoColor=white" alt="Primary contact: Telegram" />
-  </a>
   <a href="https://www.linkedin.com/in/aleksey-kabanov/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile link" />
-  </a>
-  <a href="https://vk.com/artifico">
-    <img src="https://img.shields.io/badge/VK-Profile-0077FF?style=for-the-badge&logo=vk&logoColor=white" alt="VK profile link" />
   </a>
 </div>
 
@@ -93,7 +87,6 @@ clients:
 * **Автоматизация и качество**: валидаторы, строгие JSON-контракты, воспроизводимые пайплайны
 * **Инженерия + восприятие**: интерфейсы/тексты/визуал, которые проще понять и приятнее использовать
 
-> Если хочешь обсудить задачу — проще всего написать в Telegram: [https://t.me/artifico_ru](https://t.me/artifico_ru)
 
 ---
 
@@ -265,9 +258,7 @@ clients:
 
 ## 📫 Contact Me
 
-📡 **Telegram:** [@artifico_ru](https://t.me/artifico_ru)
 💼 **LinkedIn:** [Profile](https://www.linkedin.com/in/kotleha/)
-🎭 **VK:** [Profile](https://vk.com/artifico)
 
 ---
 

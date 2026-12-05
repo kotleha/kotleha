@@ -14,12 +14,6 @@
 </h1>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/aleksey-kabanov/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile link" />
-  </a>
-</div>
-
-<div align="center">
   <img src="https://komarev.com/ghpvc/?username=kotleha&style=flat-square&color=3A6FDB" alt="Profile views counter" />
 </div>
 
